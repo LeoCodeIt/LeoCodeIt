@@ -15,7 +15,7 @@ const START = '<!-- latest:start -->';
 const END = '<!-- latest:end -->';
 const LIMIT = 5;
 
-const TYPE_LABEL = { 'case-study': 'Case study', pattern: 'Pattern' };
+const TYPE_LABEL = { 'case-study': 'Case study', pattern: 'Pattern', update: 'Shopify update' };
 
 /**
  * Categories kept out of the profile block. Merchant-facing and storefront work
