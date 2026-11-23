@@ -69,11 +69,11 @@ What happens to a webhook handler after the happy path ends: duplicate deliverie
 Case studies and architecture patterns from real projects, anonymised. This list is regenerated weekly from the site.
 
 <!-- latest:start -->
+- **[Shopify catalog weights: normalize mixed units before import](https://codepunklab.com/patterns/catalog-weight-unit-normalization/)** · Pattern · 2026-11-23
+- **[Abandoned checkout recovery URL: from December 1, 2026 apps need name, email, phone and address access](https://codepunklab.com/shopify-updates/abandoned-checkout-url-protected-data-december-2026/)** · Shopify update · 2026-11-23
 - **[ERP as the Single Source of Truth for Shopify Product Data](https://codepunklab.com/patterns/shopify-erp-single-source-of-truth/)** · Pattern · 2026-10-17
 - **[Italian Electronic Invoice Data Collection at Checkout for a Shopify Plus Wine Retailer](https://codepunklab.com/case-studies/italian-electronic-invoice-checkout/)** · Case study · 2026-08-13
 - **[Multi-Market Catalog Search Migration for a High-SKU Shopify Plus Wine Retailer](https://codepunklab.com/case-studies/multi-market-catalog-search-migration/)** · Case study · 2026-08-13
-- **[Multi-Brand Catalog Replatforming to Shopify for a DIY Paint and Finishes Retailer](https://codepunklab.com/case-studies/multi-brand-catalog-replatforming/)** · Case study · 2026-08-12
-- **[Preparing a Shopify Plus Catalog for AI Agent Discovery via Storefront MCP](https://codepunklab.com/case-studies/ai-agent-discovery-readiness/)** · Case study · 2026-08-12
 <!-- latest:end -->
 
 ---
