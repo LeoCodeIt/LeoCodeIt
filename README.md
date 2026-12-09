@@ -1,6 +1,6 @@
-# Leonardo Pedani
+# Leonardo Cassai Pedani
 
-**Shopify Plus Architect & Integration Engineer** — building scalable integration and middleware systems for enterprise ecommerce.
+**Freelance Shopify Plus developer in Italy** — ERP integrations, custom checkout and the middleware between Shopify and the systems a merchant already runs.
 
 [codepunklab.com](https://codepunklab.com) · [LinkedIn](https://www.linkedin.com/in/leonardo-cassai-pedani/) · info@codepunklab.com
 
@@ -25,6 +25,17 @@ flowchart LR
     G -.-> O["Observability<br/>processing lag · queue depth<br/>DLQ growth · write success rate"]
     W -.-> O
 ```
+
+---
+
+## Services
+
+- **[Shopify ERP integration](https://codepunklab.com/services/shopify-erp-integration/)** — orders, stock, prices and products in sync with NetSuite, SAP, Dynamics, Odoo, TeamSystem, Zucchetti or a custom ERP
+- **[Shopify Plus checkout customization](https://codepunklab.com/services/shopify-plus-checkout-customization/)** — Checkout UI Extensions and Shopify Functions, and migrations off checkout.liquid
+- **[WooCommerce to Shopify migration](https://codepunklab.com/services/woocommerce-to-shopify-migration/)** — catalog redesign, order history, 301 redirects, ERP connected
+- **[Freelance Shopify Plus developer](https://codepunklab.com/services/freelance-shopify-plus-developer/)** — custom logic, B2B and the work no app really does, for merchants and agencies
+
+In Italian: [servizi](https://codepunklab.com/it/servizi/).
 
 ---
 
@@ -66,7 +77,7 @@ What happens to a webhook handler after the happy path ends: duplicate deliverie
 
 ## From codepunklab.com
 
-Case studies and architecture patterns from real projects, anonymised. This list is regenerated weekly from the site.
+Case studies, architecture patterns and Shopify platform updates from codepunklab.com; case studies are from real projects, anonymised. This list is regenerated weekly from the site.
 
 <!-- latest:start -->
 - **[Storefront API 2027-01: storeAvailability can also return walk-in shops, not only pickup locations](https://codepunklab.com/shopify-updates/storefront-store-availability-physical-storefront-2027-01/)** · Shopify update · 2026-12-04
@@ -80,6 +91,8 @@ Case studies and architecture patterns from real projects, anonymised. This list
 
 ## Contact
 
-Available for Shopify Plus integration architecture work — audits, middleware design, ERP and marketplace connectors.
+Available for Shopify Plus integration work — ERP and marketplace connectors, middleware design, custom checkout, audits. For merchants, and for agencies that need a Shopify Plus specialist.
+
+**How to start:** a free 30-minute call, then a fixed-price assessment (€700 + VAT, delivered in 5 business days, credited against the build if we go ahead). → [How I work](https://codepunklab.com/work-with-us/)
 
 **[codepunklab.com](https://codepunklab.com)** · [versione italiana](https://codepunklab.com/it/) · [LinkedIn](https://www.linkedin.com/in/leonardo-cassai-pedani/) · info@codepunklab.com
